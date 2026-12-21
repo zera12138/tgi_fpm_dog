@@ -164,5 +164,12 @@ bash run.sh
 
 ## 许可证与引用
 
-MIT，见 `LICENSE`。若使用本工程，请同时引用上游 TGI 与 Watch Your Step，引用信息见
-`CITATION.cff`。
+自本次提交起，zera12138 拥有版权的原创贡献采用
+[MITNC-1.0（MIT + NO CLAUDE）](LICENSE-MITNC)。对上游文件的修改，仅其中的原创部分适用该许可。
+此前版本已授予的许可保持不变。
+
+ETH Zurich 的上游代码沿用 [MIT 许可](LICENSE)。其他上游代码、依赖及第三方提供的
+URDF、网格等资产仍遵循各自的许可与版权声明，相关文件见 [licenses/](licenses/)。
+
+若使用本工程，请同时引用上游 TGI 与 Watch Your Step，引用信息见
+[`CITATION.cff`](CITATION.cff)。
